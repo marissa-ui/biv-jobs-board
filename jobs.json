@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:52:08.627697+00:00",
+  "generated_at": "2026-12-04T14:37:33.691333+00:00",
   "total_jobs": 43,
   "companies": [
     {
@@ -207,6 +207,13 @@
           "department": "Engineering",
           "url": "https://jobs.ashbyhq.com/civilgrid/176be581-ab1f-4272-8029-8e63fcee1b88",
           "posted_at": "2026-11-25T22:38:10.067+00:00"
+        },
+        {
+          "title": "Senior/Staff Product Manager",
+          "location": "Boston",
+          "department": "Product",
+          "url": "https://jobs.ashbyhq.com/civilgrid/a7d6ada4-b618-4ce4-8b59-e0db79ff38ec",
+          "posted_at": "2026-12-04T06:17:27.578+00:00"
         },
         {
           "title": "Senior/Staff Security Engineer",
@@ -484,13 +491,6 @@
           "department": "Engineering",
           "url": "https://jobs.ashbyhq.com/sewer-ai/c0722b4d-ec2c-4e30-bdd0-f6736fd2b8a1",
           "posted_at": "2026-11-02T22:26:44.198+00:00"
-        },
-        {
-          "title": "Sales Development Representative",
-          "location": "Remote",
-          "department": "Sales & Marketing",
-          "url": "https://jobs.ashbyhq.com/sewer-ai/29058bd1-c5ae-4104-ab4d-b4822e59c7a8",
-          "posted_at": "2026-12-02T23:42:53.733+00:00"
         },
         {
           "title": "Senior Site Reliability Engineer, Agentic Automation",
