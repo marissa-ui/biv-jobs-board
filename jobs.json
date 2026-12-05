@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T14:37:33.691333+00:00",
-  "total_jobs": 43,
+  "generated_at": "2026-12-05T15:27:33.935929+00:00",
+  "total_jobs": 44,
   "companies": [
     {
       "name": "2S Water",
@@ -41,6 +41,20 @@
           "location": "Knoxville, Tennessee",
           "department": "Production",
           "url": "https://aquamembranes.bamboohr.com/careers/51",
+          "posted_at": ""
+        },
+        {
+          "title": "Senior Sales Manager",
+          "location": "",
+          "department": "Marketing",
+          "url": "https://aquamembranes.bamboohr.com/careers/52",
+          "posted_at": ""
+        },
+        {
+          "title": "Senior Sales Manager (East Coast)",
+          "location": "",
+          "department": "Marketing",
+          "url": "https://aquamembranes.bamboohr.com/careers/53",
           "posted_at": ""
         }
       ],
@@ -195,13 +209,6 @@
           "posted_at": "2026-10-21T15:33:02.861+00:00"
         },
         {
-          "title": "Research Coordinator",
-          "location": "Charlotte",
-          "department": "Data",
-          "url": "https://jobs.ashbyhq.com/civilgrid/4f2d8150-e456-4b9d-98d3-f28010b186b0",
-          "posted_at": "2026-11-19T20:59:55.404+00:00"
-        },
-        {
           "title": "Senior Software Engineer",
           "location": "Boston",
           "department": "Engineering",
@@ -237,7 +244,7 @@
           "posted_at": "2026-11-23T06:50:02.021+00:00"
         },
         {
-          "title": "Full Stack Engineer",
+          "title": "Software Engineer",
           "location": "Boston",
           "department": "Engineering",
           "url": "https://jobs.ashbyhq.com/civilgrid/8fda4773-a81f-4e96-b27e-c12c1b53a969",
@@ -370,7 +377,7 @@
       "logo": "https://visible-uploads.s3.amazonaws.com/images/logos/7c45b8f8-fa9e-4d03-aabd-ce262411727b/flocean.green",
       "description": "Subsea desalination producing freshwater for coastal and island operations",
       "jobs": [],
-      "source_status": "unverified"
+      "source_status": "error_no_prior"
     },
     {
       "name": "Floodbase",
@@ -623,6 +630,7 @@
   ],
   "fetch_errors": [
     "Aquatic Labs (gusto/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468): 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468",
+    "Flocean (scrape): 404 Client Error: Not Found for url: https://www.flocean.green/jobs",
     "SwiftComply (rippling/swiftcomply): Rippling board for swiftcomply had no readable public job listings"
   ],
   "stale_companies": [
@@ -639,7 +647,6 @@
     "CNSRV",
     "Current Software",
     "EPOCH",
-    "Flocean",
     "HOPE Hydration",
     "Irrigreen",
     "Laiier",
@@ -653,6 +660,7 @@
   ],
   "failed_companies": [
     "Aquatic Labs",
+    "Flocean",
     "SwiftComply"
   ],
   "unsupported_companies": [],
