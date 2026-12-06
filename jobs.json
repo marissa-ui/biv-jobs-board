@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:27:33.935929+00:00",
+  "generated_at": "2026-12-06T15:29:55.601007+00:00",
   "total_jobs": 44,
   "companies": [
     {
@@ -377,7 +377,7 @@
       "logo": "https://visible-uploads.s3.amazonaws.com/images/logos/7c45b8f8-fa9e-4d03-aabd-ce262411727b/flocean.green",
       "description": "Subsea desalination producing freshwater for coastal and island operations",
       "jobs": [],
-      "source_status": "error_no_prior"
+      "source_status": "unverified"
     },
     {
       "name": "Floodbase",
@@ -630,7 +630,6 @@
   ],
   "fetch_errors": [
     "Aquatic Labs (gusto/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468): 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468",
-    "Flocean (scrape): 404 Client Error: Not Found for url: https://www.flocean.green/jobs",
     "SwiftComply (rippling/swiftcomply): Rippling board for swiftcomply had no readable public job listings"
   ],
   "stale_companies": [
@@ -647,6 +646,7 @@
     "CNSRV",
     "Current Software",
     "EPOCH",
+    "Flocean",
     "HOPE Hydration",
     "Irrigreen",
     "Laiier",
@@ -660,7 +660,6 @@
   ],
   "failed_companies": [
     "Aquatic Labs",
-    "Flocean",
     "SwiftComply"
   ],
   "unsupported_companies": [],
