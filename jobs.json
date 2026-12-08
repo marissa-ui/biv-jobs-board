@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T18:58:21.600521+00:00",
-  "total_jobs": 44,
+  "generated_at": "2026-12-08T18:00:25.602331+00:00",
+  "total_jobs": 43,
   "companies": [
     {
       "name": "2S Water",
@@ -46,14 +46,14 @@
         {
           "title": "Senior Sales Manager",
           "location": "",
-          "department": "Marketing",
+          "department": "Sales",
           "url": "https://aquamembranes.bamboohr.com/careers/52",
           "posted_at": ""
         },
         {
           "title": "Senior Sales Manager (East Coast)",
           "location": "",
-          "department": "Marketing",
+          "department": "Sales",
           "url": "https://aquamembranes.bamboohr.com/careers/53",
           "posted_at": ""
         }
@@ -132,13 +132,6 @@
         },
         {
           "title": "Plumber",
-          "location": "Bridgeport, CT",
-          "department": "",
-          "url": "https://beagle-services.breezy.hr/p/59d4398e084f-plumber",
-          "posted_at": "2026-11-12T23:32:30.536Z"
-        },
-        {
-          "title": "Plumber",
           "location": "San Diego, CA",
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/ce1942f7cc0d-plumber",
@@ -159,11 +152,11 @@
           "posted_at": "2026-11-17T20:54:09.167Z"
         },
         {
-          "title": "Plumbing Technician",
-          "location": "Bridgeport, CT",
-          "department": null,
-          "url": "https://beagle-services.breezy.hr/p/0eb0bd644663-plumbing-technician",
-          "posted_at": "2026-11-17T17:35:26.564Z"
+          "title": "Plumber",
+          "location": "Atlanta, US",
+          "department": "",
+          "url": "https://beagle-services.breezy.hr/p/c34efd3637e0-plumber",
+          "posted_at": "2026-12-08T17:22:47.542Z"
         }
       ],
       "source_status": "ok"
