@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:00:25.602331+00:00",
+  "generated_at": "2026-12-09T20:29:33.813014+00:00",
   "total_jobs": 43,
   "companies": [
     {
@@ -132,13 +132,6 @@
         },
         {
           "title": "Plumber",
-          "location": "San Diego, CA",
-          "department": "",
-          "url": "https://beagle-services.breezy.hr/p/ce1942f7cc0d-plumber",
-          "posted_at": "2026-11-17T20:55:31.501Z"
-        },
-        {
-          "title": "Plumber",
           "location": "San Jose, CA",
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/c8051c25622b-plumber",
@@ -157,6 +150,13 @@
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/c34efd3637e0-plumber",
           "posted_at": "2026-12-08T17:22:47.542Z"
+        },
+        {
+          "title": "Plumber",
+          "location": "San Diego, CA",
+          "department": null,
+          "url": "https://beagle-services.breezy.hr/p/2e5d83a7d54a-plumber",
+          "posted_at": "2026-12-09T05:43:54.289Z"
         }
       ],
       "source_status": "ok"
