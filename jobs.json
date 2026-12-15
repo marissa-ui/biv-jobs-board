@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T21:13:40.632607+00:00",
-  "total_jobs": 44,
+  "generated_at": "2026-12-15T01:16:48.288588+00:00",
+  "total_jobs": 41,
   "companies": [
     {
       "name": "2S Water",
@@ -109,13 +109,6 @@
       "logo": "https://visible-uploads.s3.amazonaws.com/images/logos/6853dbc3-6c8a-4121-9e0c-5bf7834aae7d/beagle_services.com",
       "description": "Installer for home and commercial water IoT, leak detection, and shutoff",
       "jobs": [
-        {
-          "title": "Customer Success Coordinator/Plumbing Dispatch",
-          "location": "Phoenix, AZ",
-          "department": "",
-          "url": "https://beagle-services.breezy.hr/p/d813e0c3cedf-customer-success-coordinator-plumbing-dispatch",
-          "posted_at": "2026-11-19T14:20:40.372Z"
-        },
         {
           "title": "Future Opportunities - Master Plumber",
           "location": "United States",
@@ -470,20 +463,6 @@
           "department": "Any Department",
           "url": "https://jobs.ashbyhq.com/sewer-ai/58eccfc8-69ea-476d-a556-5b19c2c7b308",
           "posted_at": "2025-09-24T17:35:46.462+00:00"
-        },
-        {
-          "title": "Sales Development Representative",
-          "location": "Remote",
-          "department": "Sales & Marketing",
-          "url": "https://jobs.ashbyhq.com/sewer-ai/4418eb46-6ad1-4748-8b4f-5ea74218fb8b",
-          "posted_at": "2026-10-30T20:53:21.747+00:00"
-        },
-        {
-          "title": "Wastewater Civil Engineer",
-          "location": "Hybrid",
-          "department": "Product & Design",
-          "url": "https://jobs.ashbyhq.com/sewer-ai/244621fe-f6e9-488f-81d5-49d4bbc40a9f",
-          "posted_at": "2026-09-28T15:27:11.678+00:00"
         },
         {
           "title": "Forward Deployed Engineer Manager",
