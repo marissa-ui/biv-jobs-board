@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:16:48.288588+00:00",
+  "generated_at": "2026-12-16T02:09:09.712954+00:00",
   "total_jobs": 41,
   "companies": [
     {
@@ -249,6 +249,13 @@
           "department": "Sales",
           "url": "https://jobs.ashbyhq.com/civilgrid/702a5e89-f063-4fce-8b2e-73610e8002e5",
           "posted_at": "2026-12-01T18:55:40.042+00:00"
+        },
+        {
+          "title": "Customer Support Specialist",
+          "location": "Kansas City / Charlotte",
+          "department": "Customer Success",
+          "url": "https://jobs.ashbyhq.com/civilgrid/67da65b9-b32d-47d2-8aed-19cc31ebc6e7",
+          "posted_at": "2026-12-15T17:48:25.564+00:00"
         }
       ],
       "source_status": "ok"
@@ -450,13 +457,6 @@
       "logo": "https://visible-uploads.s3.amazonaws.com/images/logos/396728f3-246e-4eaa-af92-00f77aec098e/sewerai.com",
       "description": "AI that analyzes sewer-pipe inspection footage and detects defects",
       "jobs": [
-        {
-          "title": "Senior/Staff Software Engineer",
-          "location": "Remote",
-          "department": "Engineering",
-          "url": "https://jobs.ashbyhq.com/sewer-ai/40904de2-3b6f-4257-b26b-c025bbd322d9",
-          "posted_at": "2026-11-03T23:08:17.953+00:00"
-        },
         {
           "title": "General Application",
           "location": "Hybrid",
