@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:46:02.406628+00:00",
-  "total_jobs": 41,
+  "generated_at": "2026-12-18T12:24:44.936444+00:00",
+  "total_jobs": 39,
   "companies": [
     {
       "name": "2S Water",
@@ -41,20 +41,6 @@
           "location": "Knoxville, Tennessee",
           "department": "Production",
           "url": "https://aquamembranes.bamboohr.com/careers/51",
-          "posted_at": ""
-        },
-        {
-          "title": "Senior Sales Manager",
-          "location": "",
-          "department": "Sales",
-          "url": "https://aquamembranes.bamboohr.com/careers/52",
-          "posted_at": ""
-        },
-        {
-          "title": "Sales Manager (East Coast)",
-          "location": "",
-          "department": "Sales",
-          "url": "https://aquamembranes.bamboohr.com/careers/53",
           "posted_at": ""
         },
         {
@@ -135,35 +121,35 @@
           "location": "Stratford, CT",
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/b572f351c050-master-plumber",
-          "posted_at": "2026-11-17T04:56:32.072Z"
+          "posted_at": "2026-12-17T22:17:39.316Z"
         },
         {
           "title": "Plumber",
           "location": "San Jose, CA",
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/c8051c25622b-plumber",
-          "posted_at": "2026-11-17T20:55:03.092Z"
+          "posted_at": "2026-12-17T22:15:42.757Z"
         },
         {
           "title": "Plumber",
           "location": "Los Angeles, CA",
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/8b6e681a0c24-plumber",
-          "posted_at": "2026-11-17T20:54:09.167Z"
+          "posted_at": "2026-12-17T22:18:18.703Z"
         },
         {
           "title": "Plumber",
           "location": "Atlanta, US",
           "department": "",
           "url": "https://beagle-services.breezy.hr/p/c34efd3637e0-plumber",
-          "posted_at": "2026-12-08T17:22:47.542Z"
+          "posted_at": "2026-12-17T21:52:30.280Z"
         },
         {
           "title": "Plumber",
           "location": "San Diego, CA",
-          "department": null,
+          "department": "",
           "url": "https://beagle-services.breezy.hr/p/2e5d83a7d54a-plumber",
-          "posted_at": "2026-12-09T05:43:54.289Z"
+          "posted_at": "2026-12-17T22:16:28.949Z"
         }
       ],
       "source_status": "ok"
@@ -609,7 +595,7 @@
   ],
   "fetch_errors": [
     "Aquatic Labs (gusto/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468): 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468",
-    "SwiftComply (rippling/swiftcomply): Rippling board for swiftcomply had no readable public job listings"
+    "SwiftComply (rippling/swiftcomply): 403 Client Error: Forbidden for url: https://ats.rippling.com/embed/swiftcomply/jobs"
   ],
   "stale_companies": [
     "Aquatic Labs",
