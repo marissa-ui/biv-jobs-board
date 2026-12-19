@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:24:44.936444+00:00",
+  "generated_at": "2026-12-19T11:48:00.120592+00:00",
   "total_jobs": 39,
   "companies": [
     {
@@ -67,7 +67,7 @@
       "logo": "https://visible-uploads.s3.amazonaws.com/images/logos/58a0a4f6-2110-495d-bb3d-05efc939c87b/aquafortus.com",
       "description": "Materials-science brine treatment for low-cost zero-liquid-discharge desalination",
       "jobs": [],
-      "source_status": "unverified"
+      "source_status": "error_no_prior"
     },
     {
       "name": "Aquatic Labs",
@@ -594,6 +594,7 @@
     }
   ],
   "fetch_errors": [
+    "Aquafortus (scrape): 403 Client Error: Forbidden for url: https://www.aquafortus.net/",
     "Aquatic Labs (gusto/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468): 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468",
     "SwiftComply (rippling/swiftcomply): 403 Client Error: Forbidden for url: https://ats.rippling.com/embed/swiftcomply/jobs"
   ],
@@ -605,7 +606,6 @@
     "2S Water",
     "Aclarity",
     "AlgaFilm",
-    "Aquafortus",
     "AquiSense",
     "Biota",
     "CNSRV",
@@ -624,6 +624,7 @@
     "TeamSolve"
   ],
   "failed_companies": [
+    "Aquafortus",
     "Aquatic Labs",
     "SwiftComply"
   ],
