@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:48:27.781030+00:00",
-  "total_jobs": 40,
+  "generated_at": "2026-12-23T13:30:13.328614+00:00",
+  "total_jobs": 41,
   "companies": [
     {
       "name": "2S Water",
@@ -171,10 +171,10 @@
       "description": "Smart heat-pump water heaters",
       "jobs": [
         {
-          "title": "Business Development Associate",
+          "title": "Senior Controls Engineer",
           "location": "Wilmington, MA",
           "department": "",
-          "url": "https://cdn.calasystems.com/documents/74c36614c7480611/Biz-Dev-Associate-JD.pdf",
+          "url": "https://cdn.calasystems.com/documents/e0f2234124e3da1f/Senior-Controls-Engineer-JD.pdf",
           "posted_at": ""
         }
       ],
@@ -498,6 +498,13 @@
           "department": "Sales & Marketing",
           "url": "https://jobs.ashbyhq.com/sewer-ai/1e119e59-ed0a-44c6-960b-2d471969841f",
           "posted_at": "2026-11-18T23:31:43.478+00:00"
+        },
+        {
+          "title": "Talent Coordinator",
+          "location": "Hybrid ",
+          "department": "G&A",
+          "url": "https://jobs.ashbyhq.com/sewer-ai/55f64b88-a0ef-4aeb-a3e3-b76fc498e377",
+          "posted_at": "2026-12-22T20:52:57.337+00:00"
         }
       ],
       "source_status": "ok"
