@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:28:40.427127+00:00",
+  "generated_at": "2026-12-26T12:47:08.962984+00:00",
   "total_jobs": 41,
   "companies": [
     {
@@ -27,7 +27,7 @@
       "logo": "https://visible-uploads.s3.amazonaws.com/images/logos/a57e6ebf-fcd6-41fe-b96b-5d0902f99d92/algalfilm_technologies.com",
       "description": "Algae-based wastewater treatment that captures nutrients and CO2",
       "jobs": [],
-      "source_status": "unverified"
+      "source_status": "error_no_prior"
     },
     {
       "name": "Aqua Membranes",
@@ -608,6 +608,7 @@
     }
   ],
   "fetch_errors": [
+    "AlgaFilm (scrape): 401 Client Error: Unauthorized for url: https://algafilm.com/",
     "Aquatic Labs (gusto/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468): 403 Client Error: Forbidden for url: https://jobs.gusto.com/boards/aquatic-labs-8d113062-708f-4c04-ba0f-e3fe1c9ef468",
     "Cala Systems (cala/None): Cala job card has no unique readable title and employer PDF",
     "SwiftComply (rippling/swiftcomply): 403 Client Error: Forbidden for url: https://ats.rippling.com/embed/swiftcomply/jobs"
@@ -620,7 +621,6 @@
   "unverified_companies": [
     "2S Water",
     "Aclarity",
-    "AlgaFilm",
     "Aquafortus",
     "AquiSense",
     "Biota",
@@ -640,6 +640,7 @@
     "TeamSolve"
   ],
   "failed_companies": [
+    "AlgaFilm",
     "Aquatic Labs",
     "Cala Systems",
     "SwiftComply"
