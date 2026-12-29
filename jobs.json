@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:08:12.483079+00:00",
-  "total_jobs": 41,
+  "generated_at": "2026-12-29T14:51:19.205883+00:00",
+  "total_jobs": 42,
   "companies": [
     {
       "name": "2S Water",
@@ -456,6 +456,13 @@
           "department": "Any Department",
           "url": "https://jobs.ashbyhq.com/sewer-ai/58eccfc8-69ea-476d-a556-5b19c2c7b308",
           "posted_at": "2025-09-24T17:35:46.462+00:00"
+        },
+        {
+          "title": "Sales Development Representative",
+          "location": "Remote",
+          "department": "Sales & Marketing",
+          "url": "https://jobs.ashbyhq.com/sewer-ai/4418eb46-6ad1-4748-8b4f-5ea74218fb8b",
+          "posted_at": "2026-12-28T21:00:21.164+00:00"
         },
         {
           "title": "Forward Deployed Engineer Manager",
