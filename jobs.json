@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:58:32.131868+00:00",
+  "generated_at": "2026-12-31T14:14:18.958821+00:00",
   "total_jobs": 41,
   "companies": [
     {
@@ -458,13 +458,6 @@
           "posted_at": "2026-12-28T21:00:21.164+00:00"
         },
         {
-          "title": "Forward Deployed Engineer Manager",
-          "location": "Remote",
-          "department": "Engineering",
-          "url": "https://jobs.ashbyhq.com/sewer-ai/19d25efd-746b-45f1-a725-c0260c028938",
-          "posted_at": "2026-10-16T19:39:33.901+00:00"
-        },
-        {
           "title": "Senior Software Engineer, Pioneer Desktop",
           "location": "Remote",
           "department": "Engineering",
@@ -505,6 +498,13 @@
           "department": "G&A",
           "url": "https://jobs.ashbyhq.com/sewer-ai/55f64b88-a0ef-4aeb-a3e3-b76fc498e377",
           "posted_at": "2026-12-22T20:52:57.337+00:00"
+        },
+        {
+          "title": "Customer Support Technician",
+          "location": "Remote",
+          "department": "COGS",
+          "url": "https://jobs.ashbyhq.com/sewer-ai/bc3f88ed-3b22-44fc-a826-2387ebe7e0bf",
+          "posted_at": "2026-12-30T19:50:22.964+00:00"
         }
       ],
       "source_status": "ok"
