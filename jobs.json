@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:14:18.958821+00:00",
-  "total_jobs": 41,
+  "generated_at": "2027-01-01T14:47:56.078998+00:00",
+  "total_jobs": 42,
   "companies": [
     {
       "name": "2S Water",
@@ -505,6 +505,13 @@
           "department": "COGS",
           "url": "https://jobs.ashbyhq.com/sewer-ai/bc3f88ed-3b22-44fc-a826-2387ebe7e0bf",
           "posted_at": "2026-12-30T19:50:22.964+00:00"
+        },
+        {
+          "title": "Technical Account Manager",
+          "location": "Remote",
+          "department": "COGS",
+          "url": "https://jobs.ashbyhq.com/sewer-ai/d7c8e4ee-3e30-4f18-9c91-bd2798cf6042",
+          "posted_at": "2026-12-31T17:45:23.246+00:00"
         }
       ],
       "source_status": "ok"
